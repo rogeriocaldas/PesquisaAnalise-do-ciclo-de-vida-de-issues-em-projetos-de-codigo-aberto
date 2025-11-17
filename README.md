@@ -1,0 +1,1 @@
+# PesquisaAnalise-do-ciclo-de-vida-de-issues-em-projetos-de-codigo-aberto
